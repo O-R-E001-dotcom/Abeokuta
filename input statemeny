@@ -7,4 +7,4 @@ age = int(input("Enter your age: "))
 print(f"You will be {age + 1} years old next year.")
 # Calculator uaing input
 num1 = float(input{"Enter first number"})
-num2 = float(input{"Enter second number: "})
+num2 = floatinput{"Enter second number: "})
