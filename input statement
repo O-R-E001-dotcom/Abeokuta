@@ -1,0 +1,9 @@
+# Basic usage of input()
+name = input("Enter your name: ")
+print("Hello,", name)
+greeting = input("Enter your greeting: ")
+print("Hello,", greeting)
+greeting = input("Enter your greeting: ")
+order = input("Enter your order: ")
+sum_result = greeting + order 
+print(f"Hello {greeting} {order} {sum_result}.")

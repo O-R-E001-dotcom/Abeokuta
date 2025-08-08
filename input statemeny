@@ -1,0 +1,10 @@
+# Basic usage of input()
+name = input("Enter your name: ")
+print("Hello,", name)
+
+# Convert input to integar
+age = int(input("Enter your age: "))
+print(f"You will be {age + 1} years old next year.")
+# Calculator uaing input
+num1 = float(input{"Enter first number"})
+num2 = float(input{"Enter second number: "})
